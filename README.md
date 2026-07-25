@@ -7,7 +7,6 @@
 - 😄 Pronouns: He/Him
 - 🏦 I build and own backend services for **FirstX.CEL**, IDFC FIRST Bank's Corporate Customer Experience Layer — a platform recognized with the Best CMS Bank of the Year, Global Fintech, and Triple A Treasurise awards in 2025
 - 🔧 Currently working with Java, Spring Boot, Kafka, Redis, and OracleDB in a microservices architecture, with observability powered by Grafana, Prometheus, and ELK
-- 🌱 Prepping for the GRE and IELTS as I work toward a Master's degree abroad (targeting Fall 2027)
 - 💬 Ask me about backend systems, fintech engineering, or anything about grad school prep
 - ⚡ Fun fact: I listen to a lot of Arctic Monkeys
 
